@@ -6,6 +6,11 @@
 
 - Update to Gearmulator 2.2.30 and carry forward the MPC DSP ring configuration and firmware MIDI drain used by accelerated bounce. [Local migration checks](docs/tests/2026-12-06-gearmulator-2.2.30.md)
 
+### Fixes
+
+- Restore the BANKS page that contains the saved bank when loading a project with an edited sound. [Regression checks](docs/tests/2026-12-06-code-review.md)
+- Keep random preset selection safe when multiple plugin instances invoke RANDOM on different threads. [Review and validation](docs/tests/2026-12-06-code-review.md)
+
 ## 1.2.0
 
 ### Presets
