@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Gearmulator
+
+- Update to Gearmulator 2.2.30 and carry forward the MPC DSP ring configuration and firmware MIDI drain used by accelerated bounce. [Local migration checks](docs/tests/2026-12-06-gearmulator-2.2.30.md)
+
 ## 1.2.0
 
 ### Presets
